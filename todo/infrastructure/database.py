@@ -6,11 +6,11 @@
 #    By: lucas <lucas@tsiaraso.com>                    +########+              #
 #                                                          +###+               #
 #    Created: 2025/03/07 23:49:46 by lucas                   ##+               #
-#    Updated: 2025/03/07 23:49:46 by lucas                   #+                #
+#    Updated: 2025/03/08 00:37:42 by lucas                   #+                #
 #                                                                              #
 # **************************************************************************** #
 
-from todo.domain.todo import Task
+from todo.entities.todo import Task
 from typing import Dict, List
 
 

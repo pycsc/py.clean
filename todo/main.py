@@ -6,13 +6,13 @@
 #    By: lucas <lucas@tsiaraso.com>                    +########+              #
 #                                                          +###+               #
 #    Created: 2025/03/07 23:49:46 by lucas                   ##+               #
-#    Updated: 2025/03/07 23:49:46 by lucas                   #+                #
+#    Updated: 2025/03/08 00:37:42 by lucas                   #+                #
 #                                                                              #
 # **************************************************************************** #
 
 from fastapi import FastAPI, HTTPException
 from todo.usecases.todo_usecase import TodoUseCase
-from todo.adapters.todo_repository import TodoRepository
+from todo.interfaces.todo_repository import TodoRepository
 from todo.infrastructure.database import InMemoryDatabase
 
 app = FastAPI()

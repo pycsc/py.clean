@@ -6,13 +6,13 @@
 #    By: lucas <lucas@tsiaraso.com>                    +########+              #
 #                                                          +###+               #
 #    Created: 2025/03/07 23:49:46 by lucas                   ##+               #
-#    Updated: 2025/03/07 23:49:46 by lucas                   #+                #
+#    Updated: 2025/03/08 00:37:42 by lucas                   #+                #
 #                                                                              #
 # **************************************************************************** #
 
 from typing import List
-from todo.domain.todo import Task
-from todo.adapters.todo_repository import TodoRepository
+from todo.entities.todo import Task
+from todo.interfaces.todo_repository import TodoRepository
 from datetime import datetime
 
 

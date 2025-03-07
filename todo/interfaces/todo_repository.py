@@ -6,11 +6,11 @@
 #    By: lucas <lucas@tsiaraso.com>                    +########+              #
 #                                                          +###+               #
 #    Created: 2025/03/08 00:12:42 by lucas                   ##+               #
-#    Updated: 2025/03/08 00:12:42 by lucas                   #+                #
+#    Updated: 2025/03/08 00:37:42 by lucas                   #+                #
 #                                                                              #
 # **************************************************************************** #
 
-from todo.domain.todo import Task
+from todo.entities.todo import Task
 from todo.infrastructure.database import InMemoryDatabase
 
 
