@@ -6,7 +6,7 @@
 #    By: lucas <lucas@tsiaraso.com>                    +########+              #
 #                                                          +###+               #
 #    Created: 2025/03/07 23:49:46 by lucas                   ##+               #
-#    Updated: 2026/03/12 12:36:40 by lucas                   #+                #
+#    Updated: 2026/03/12 12:43:12 by lucas                   #+                #
 #                                                                              #
 # **************************************************************************** #
 
@@ -59,3 +59,8 @@ def update_todo(todo_id: int, body: UpdateBody):
 def delete_todo(todo_id: int):
     if not _uc.delete(todo_id):
         raise HTTPException(404, detail="not found")
+
+
+if __name__ == "__main__":
+    import uvicorn
+    uvicorn.run("todo.main:app", host="0.0.0.0", port=8080)
